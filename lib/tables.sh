@@ -4,7 +4,7 @@ IFS=$'\n\t'
 
 # Expect CURRENT_DB and DB_DIR to be set (sourced from main)
 if [ -z "${CURRENT_DB:-}" ]; then
-    echo "CURRENT_DB not set. Try connect data base first"
+    echo "CURRENT_DB not set. Try to connect data base first"
     return 1
 fi
 TABLE_DIR="${DB_DIR%/}/$CURRENT_DB"
