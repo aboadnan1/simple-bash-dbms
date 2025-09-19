@@ -4,7 +4,7 @@ IFS=$'\n\t'
 
 # Expect CURRENT_DB and DB_DIR to be set (sourced from main)
 if [ -z "${CURRENT_DB:-}" ]; then
-    echo "CURRENT_DB not set. الرجاء الاتصال بقاعدة أولاً."
+    echo "CURRENT_DB not set. Try connect data base first"
     return 1
 fi
 TABLE_DIR="${DB_DIR%/}/$CURRENT_DB"
@@ -153,7 +153,7 @@ insert_into_table() {
             # type checks
             if [ "$dtype" = "int" ]; then
                 if ! [[ "$val" =~ ^-?[0-9]+$ ]]; then
-                    echo "النوع int يتطلب قيمة رقمية صحيحة. حاول ثانية."
+                    echo "Try to enter a valid integer number"
                     continue
                 fi
             fi
